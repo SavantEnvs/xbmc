@@ -1,0 +1,9 @@
+project: savantenvs/xbmc
+target: hevc_sei
+cmds:
+  - cmd: /mayhem/fuzz_hevc_sei
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hevc_sei/testsuite

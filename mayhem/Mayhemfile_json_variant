@@ -1,0 +1,9 @@
+project: savantenvs/xbmc
+target: json_variant
+cmds:
+  - cmd: /mayhem/fuzz_json_variant
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json_variant/testsuite

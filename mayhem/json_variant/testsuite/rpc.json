@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","method":"Player.Open","params":{"item":{"file":"a.mkv"},"options":{"resume":true}},"id":"x"}

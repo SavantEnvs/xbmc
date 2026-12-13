@@ -1,0 +1,9 @@
+project: savantenvs/xbmc
+target: mpls
+cmds:
+  - cmd: /mayhem/fuzz_mpls
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mpls/testsuite

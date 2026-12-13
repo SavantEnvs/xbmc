@@ -1,0 +1,2 @@
+-rw-r--r--   1 kodi  users   1048576 Jan 12 14:02 movie.mkv
+drwxr-xr-x   2 kodi  users      4096 Mar  3  2021 Music
